@@ -41,6 +41,7 @@ NeroNet 让一个已登录的 QQ 作为 **OneBot v11** 实现端运行：QQ 消�
 - **自动恢复**：QQ 重新登录或连接中断后自动重新接入；失败时写明原因和处理办法。
 - **管理界面**：在浏览器里查看状态、配置服务、看日志、调试动作，默认只允许本机访问。
 - **只用手机部署**：在 Linux 云服务器的网页终端运行一行命令，自动装好 QQ、NeroNet 和 AstrBot，日常在 QQ 里管理，见 [手机部署](docs/PHONE.md)。
+- **安卓手机直接运行**：在 Termux 的 Ubuntu（PRoot）里运行 Linux QQ 和 NeroNet，不需要服务器，见 [PRoot 教程](docs/PROOT.md)。
 
 ## 下载
 
@@ -177,6 +178,7 @@ AstrBot 和 qq-bridge 都是独立的第三方项目，与 NeroNet 没有关联�
 | [部署说明](docs/DEPLOY.md) | 启动和停止、多个 QQ、数据目录、更新和回退、环境变量、ffmpeg、固定目录部署 |
 | [已知限制](docs/KNOWN_LIMITS.md) | QQ 版本、测试范围、没有实现的功能、运行时的表现 |
 | [手机部署](docs/PHONE.md) | 只用手机在 Linux 云服务器上部署和管理 |
+| [PRoot 教程](docs/PROOT.md) | 在安卓手机的 Termux（PRoot）里运行 |
 | [AstrBot 接入](integrations/astrbot/README.md) | 同机、跨机器、Docker，测试过的插件 |
 | [qq-bridge 接入](integrations/qq-bridge/README.md) | 适配器、DSH Web 和桌面客户端、与 AstrBot 共存 |
 | [使用须知](EULA.md)、[数据说明](PRIVACY.md) | 首次登录管理界面时需要确认 |
